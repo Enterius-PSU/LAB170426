@@ -1,3 +1,6 @@
+// Кушев Александр БАС-2
+// Лабораторная работа №6 (Задание №1)
+
 using System;
 
 internal class Program

@@ -1,3 +1,6 @@
+// Кушев Александр БАС-2
+// Лабораторная работа №6 (Задание №2 и №3)
+
 using System;
 
 internal sealed class Triangle
