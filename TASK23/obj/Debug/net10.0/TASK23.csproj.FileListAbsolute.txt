@@ -1,0 +1,14 @@
+C:\Projects\C#Projects\LAB170426\TASK23\bin\Debug\net10.0\TASK23.exe
+C:\Projects\C#Projects\LAB170426\TASK23\bin\Debug\net10.0\TASK23.deps.json
+C:\Projects\C#Projects\LAB170426\TASK23\bin\Debug\net10.0\TASK23.runtimeconfig.json
+C:\Projects\C#Projects\LAB170426\TASK23\bin\Debug\net10.0\TASK23.dll
+C:\Projects\C#Projects\LAB170426\TASK23\bin\Debug\net10.0\TASK23.pdb
+C:\Projects\C#Projects\LAB170426\TASK23\obj\Debug\net10.0\TASK23.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\C#Projects\LAB170426\TASK23\obj\Debug\net10.0\TASK23.AssemblyInfoInputs.cache
+C:\Projects\C#Projects\LAB170426\TASK23\obj\Debug\net10.0\TASK23.AssemblyInfo.cs
+C:\Projects\C#Projects\LAB170426\TASK23\obj\Debug\net10.0\TASK23.csproj.CoreCompileInputs.cache
+C:\Projects\C#Projects\LAB170426\TASK23\obj\Debug\net10.0\TASK23.dll
+C:\Projects\C#Projects\LAB170426\TASK23\obj\Debug\net10.0\refint\TASK23.dll
+C:\Projects\C#Projects\LAB170426\TASK23\obj\Debug\net10.0\TASK23.pdb
+C:\Projects\C#Projects\LAB170426\TASK23\obj\Debug\net10.0\TASK23.genruntimeconfig.cache
+C:\Projects\C#Projects\LAB170426\TASK23\obj\Debug\net10.0\ref\TASK23.dll
