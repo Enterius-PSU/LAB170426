@@ -1,6 +1,3 @@
-// Кушев Александр БАС-2
-// Лабораторная работа №6 (Задание №1)
-
 using System;
 
 internal class CarPurchase
@@ -8,21 +5,18 @@ internal class CarPurchase
     private bool _hasLicense;
     private bool _hasBudget;
 
-    // По умолчанию.
     public CarPurchase()
     {
         _hasLicense = false;
         _hasBudget = false;
     }
 
-    // С параметрами.
     public CarPurchase(bool license, bool budget)
     {
         _hasLicense = license;
         _hasBudget = budget;
     }
 
-    // С копированием.
     public CarPurchase(CarPurchase other)
     {
         if (other != null)
@@ -32,13 +26,11 @@ internal class CarPurchase
         }
     }
 
-    // Есть ли лицензия и деньги на покупку.
     public bool Conjunction()
     {
         return _hasLicense && _hasBudget;
     }
 
-    // Get, Set для получения и изменения лицензии и бюджета.
     public bool GetHasLicense()
     {
         return _hasLicense;
@@ -59,7 +51,6 @@ internal class CarPurchase
         _hasBudget = value;
     }
 
-    // Для вывода.
     public override string ToString()
     {
         return $"License: {_hasLicense}, Budget: {_hasBudget}";

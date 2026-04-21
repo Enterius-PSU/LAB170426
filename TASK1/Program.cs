@@ -1,17 +1,14 @@
-// Кушев Александр БАС-2
-// Лабораторная работа №6 (Задание №1)
-
 using System;
 
 internal class Program
 {
     private static bool ReadBool(string prompt)
     {
-        bool result;
+        bool result = false;
         while (true)
         {
             Console.Write(prompt);
-            string? input = Console.ReadLine();  // допускаем null
+            string? input = Console.ReadLine();
 
             if (string.IsNullOrWhiteSpace(input))
             {
@@ -33,7 +30,7 @@ internal class Program
 
     private static double ReadDouble(string prompt)
     {
-        double result;
+        double result = 0;
         while (true)
         {
             Console.Write(prompt);
@@ -64,7 +61,6 @@ internal class Program
 
     private static void Main()
     {
-        // Тестирование базового класса
         CarPurchase car1 = new CarPurchase();
         Console.WriteLine($"car1: {car1}");
         Console.WriteLine($"Конъюнкция: {car1.Conjunction()}");

@@ -1,14 +1,10 @@
-﻿// Кушев Александр БАС-2
-// Лабораторная работа №6 (Задание №2 и №3)
-
-using System;
+﻿using System;
 
 internal class Program
 {
-    // Чтение вещественного числа с проверкой.
     private static double ReadDouble(string prompt)
     {
-        double result;
+        double result = 0;
         while (true)
         {
             Console.Write(prompt);

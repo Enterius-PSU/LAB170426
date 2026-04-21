@@ -1,6 +1,3 @@
-// Кушев Александр БАС-2
-// Лабораторная работа №6 (Задание №2 и №3)
-
 using System;
 
 internal sealed class Triangle
@@ -9,19 +6,16 @@ internal sealed class Triangle
     private double _b;
     private double _c;
 
-    // По умолчанию.
     public Triangle()
     {
         _a = _b = _c = 1.0;
     }
 
-    // С параметрами.
     public Triangle(double sideA, double sideB, double sideC)
     {
         SetSides(sideA, sideB, sideC);
     }
 
-    // С копированием.
     public Triangle(Triangle other)
     {
         if (other != null)
@@ -32,7 +26,6 @@ internal sealed class Triangle
         }
     }
 
-    // Задавание сторон треугольника.
     public void SetSides(double sideA, double sideB, double sideC)
     {
         if (sideA > 0 && sideB > 0 && sideC > 0)
@@ -47,7 +40,6 @@ internal sealed class Triangle
         }
     }
 
-    // Get, Set для стороны A треугольника.
     public double GetA()
     {
         return _a;
@@ -65,7 +57,6 @@ internal sealed class Triangle
         }
     }
 
-    // Get, Set для стороны A треугольника.
     public double GetB()
     {
         return _b;
@@ -83,7 +74,6 @@ internal sealed class Triangle
         }
     }
 
-    // Get, Set для стороны A треугольника.
     public double GetC()
     {
         return _c;
@@ -101,13 +91,11 @@ internal sealed class Triangle
         }
     }
 
-    // Существует ли треугольник с данными сторонами?
     public bool Exists()
     {
         return (_a + _b > _c) && (_a + _c > _b) && (_b + _c > _a);
     }
 
-    // Расчет площади.
     private double CalculateArea()
     {
         if (!Exists())
@@ -118,13 +106,11 @@ internal sealed class Triangle
         return Math.Sqrt(p * (p - _a) * (p - _b) * (p - _c));
     }
 
-    // Вывод.
     public override string ToString()
     {
         return $"Triangle: a={_a}, b={_b}, c={_c}, exists={Exists()}";
     }
 
-    // Расчет площади через унарный оператор.
     public static double operator -(Triangle t)
     {
         if (t == null)
@@ -134,7 +120,6 @@ internal sealed class Triangle
         return t.CalculateArea();
     }
 
-    // Неявный расчет периметра треугольника.
     public static implicit operator double(Triangle t)
     {
         if (t == null)
@@ -144,7 +129,6 @@ internal sealed class Triangle
         return t._a + t._b + t._c;
     }
 
-    // Явная проверка на существование треугольника с заданными сторонами.
     public static explicit operator bool(Triangle t)
     {
         if (t == null)
@@ -154,7 +138,6 @@ internal sealed class Triangle
         return t.Exists();
     }
 
-    // Бинарные операторы сравнения площадей
     public static bool operator <(Triangle t1, Triangle t2)
     {
         if (ReferenceEquals(t1, null) || ReferenceEquals(t2, null))
