@@ -28,7 +28,8 @@
 
 ### Тестирование
 
-Скриншоты результата работы программы
+<img width="783" height="657" alt="1" src="https://github.com/user-attachments/assets/d887e875-3998-4051-9f93-4af12e3982de" />
+
 
 # Задание 2
 
@@ -52,7 +53,8 @@
 
 ### Тестирование
 
-Скриншоты результата работы программы
+<img width="663" height="130" alt="2" src="https://github.com/user-attachments/assets/4809569d-eabc-4890-98cd-ec78fa63e28c" />
+
 
 # Задание 3
 
@@ -87,4 +89,4 @@
 
 ### Тестирование
 
-Скриншоты результата работы программы
+<img width="666" height="308" alt="3" src="https://github.com/user-attachments/assets/13d24423-f59b-486b-8800-7ab7573cceba" />
